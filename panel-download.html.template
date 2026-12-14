@@ -167,7 +167,7 @@ Note: All the files can be downloaded via <a href="https://download.electrum.org
         </td>
         <td>
             <code>tar -xvf ##distname_tgz##</code><br/>
-            <code>python3 Electrum-##VERSION##/run_electrum</code><br/>
+            <code>python3 electrum-##VERSION##/run_electrum</code><br/>
         </td>
     </tr>
     <tr>
