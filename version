@@ -1,7 +1,7 @@
 {
-    "version": "4.8.4",
-    "signatures": {"13xjmVAB1EATPP8RshTE8S8sNwwSUM9p1P": "H32yqbGwM86QszbOc331xzsV0hXjPc9qHVH2DTbkg7QhIHGSQHFiSwamdtVA357IMyqmmQojfJ1IFcmSuWsbeI0="},
+    "version": "4.9.0",
+    "signatures": {"13xjmVAB1EATPP8RshTE8S8sNwwSUM9p1P": "HzRDt6A8JkV1ByndsxCDn9URFho76v50TBokYqxmV4hwa/RkxzZB4SNuC2ZH5Bnv7W6wIqBdYwpSaWY49+bfQEY="},
     "extradata": {
-        "android_versioncode_nullarch": 45408040
+        "android_versioncode_nullarch": 45409000
     }
 }
